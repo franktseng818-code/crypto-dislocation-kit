@@ -1,0 +1,2 @@
+# Runtime: Python 3.9+ standard library only. No third-party packages required.
+# Optional: pandas is used only if you want to post-process the --csv / --json outputs yourself.
